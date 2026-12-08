@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoSub by GrafiGrow — Zero-Clutter Subtitle Downloader &amp; Embedder</title>
+<meta name="description" content="Download synced movie & TV subtitles cleanly on Windows. Automatically hides .srt clutter or embeds subtitles directly inside MKV & MP4.">
+<link rel="icon" href="favicon.ico">
+<meta property="og:title" content="AutoSub v2 by GrafiGrow — Clean Subtitle Downloader">
+<meta property="og:description" content="Hide .srt files cleanly or embed directly inside MKV/MP4. Exact OpenSubtitles hash sync + Batch Season Downloader.">
+<meta property="og:image" content="https://grafigrow.github.io/AutoSub/social-banner.png">
+<style>
+  :root { --bg: #0e141b; --panel: #161f2c; --cyan: #00e5ff; --emerald: #10b981; --pink: #ec4899; --text: #edf2f7; --muted: #9aa7bd; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at 50% 0%, #15283d 0%, var(--bg) 55%); color: var(--text); font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 48px 20px 72px; }
+  .hero { text-align: center; margin-bottom: 40px; }
+  .badge { display: inline-block; padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--cyan); background: rgba(0,229,255,.12); border: 1px solid rgba(0,229,255,.35); margin-bottom: 14px; }
+  h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 900; margin-bottom: 12px; }
+  .lead { max-width: 680px; margin: 0 auto 24px; color: var(--muted); font-size: 1.08rem; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 24px; }
+  .btn { text-decoration: none; font-weight: 700; padding: 13px 24px; border-radius: 10px; font-size: 15px; transition: transform .15s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-pri { background: linear-gradient(135deg, var(--cyan), #0099ff); color: #081018; }
+  .btn-pro { background: linear-gradient(135deg, var(--pink), #be185d); color: #fff; }
+  .btn-sec { background: var(--panel); color: #fff; border: 1px solid rgba(255,255,255,.16); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 36px; }
+  .card { background: var(--panel); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 20px; }
+  .card h3 { color: var(--cyan); font-size: 1.05rem; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: .94rem; }
+  .pro-box { background: var(--panel); border: 1px solid rgba(236,72,153,.45); border-radius: 16px; padding: 26px; margin-bottom: 36px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+  .pro-box h2 { color: #fff; margin-bottom: 6px; }
+  .pro-box p { color: var(--muted); max-width: 620px; }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; border-top: 1px solid rgba(255,255,255,.08); padding-top: 24px; }
+  footer a { color: var(--cyan); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="badge">V2.0 · HASH SYNC · ZERO .SRT CLUTTER</span>
+    <h1>AutoSub by GrafiGrow</h1>
+    <p class="lead">Download frame-accurate subtitles cleanly for movies &amp; TV episodes. Automatically hides <code>.srt</code> clutter next to videos — or embeds subtitle tracks directly inside <code>.mkv</code> &amp; <code>.mp4</code>.</p>
+    <div class="cta">
+      <a class="btn btn-pri" href="https://github.com/grafigrow/AutoSub/releases/latest/download/AutoSub-v2.0.0-Setup.exe">Download Free Setup (Windows)</a>
+      <a class="btn btn-sec" href="https://github.com/grafigrow/AutoSub/releases/latest/download/AutoSub-v2.0.0-Portable-win.zip">Portable ZIP</a>
+      <a class="btn btn-sec" href="https://github.com/grafigrow/AutoSub">Source on GitHub</a>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h3>Zero Explorer Clutter</h3><p>Auto-Hide mode saves <code>.srt</code> with Windows Hidden attribute — File Explorer stays clean while VLC &amp; MPC-HC auto-load it.</p></div>
+    <div class="card"><h3>Lossless MKV / MP4 Embed</h3><p>Pro embed mode injects UTF-8 subtitles straight into the video file without re-encoding and deletes external <code>.srt</code>.</p></div>
+    <div class="card"><h3>Exact OpenSubtitles Hash</h3><p>Matches your exact video release byte-hash first so timing stays synced frame-for-frame.</p></div>
+    <div class="card"><h3>Sync Shifter &amp; SDH Fix</h3><p>Shift mistimed lines by milliseconds (<code>+/- ms</code>), strip <code>[MUSIC]</code> tags, and toggle folder visibility cleanly.</p></div>
+  </div>
+
+  <div class="pro-box">
+    <div>
+      <h2>AutoSub Pro Upgrade — Only $1.99 (Lifetime Key)</h2>
+      <p>Keep single-video downloading &amp; hidden <code>.srt</code> mode 100% free forever — or unlock Lossless MKV/MP4 Video Embedding, Batch Season Folder Sync, SDH Tag Cleaner, and 11 Languages with an offline <code>ASPRO-...</code> key.</p>
+    </div>
+    <a class="btn btn-pro" href="https://github.com/grafigrow/AutoSub/releases">Get AutoSub Pro ($1.99)</a>
+  </div>
+
+  <footer>
+    Built by <a href="https://grafigrow.vercel.app/">GrafiGrow</a> · <a href="https://grafigrow.github.io/NetSpeedMeter/privacy.html">Privacy Policy</a> · MIT License
+  </footer>
+</div>
+</body>
+</html>
