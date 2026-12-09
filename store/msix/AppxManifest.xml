@@ -11,7 +11,7 @@
     Publisher="CN=E50B39C4-8452-4092-B79E-38E3241AF382"
     Version="2.0.0.0" />
   <Properties>
-    <DisplayName>AutoSub by GrafiGrow</DisplayName>
+    <DisplayName>AutoSub: Subtitle Downloader by GrafiGrow</DisplayName>
     <PublisherDisplayName>Grafigrow</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -24,7 +24,7 @@
   <Applications>
     <Application Id="AutoSub" Executable="AutoSub.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="AutoSub by GrafiGrow"
+        DisplayName="AutoSub: Subtitle Downloader by GrafiGrow"
         Description="Clean subtitle downloader that hides .srt clutter next to videos or embeds directly into MKV/MP4."
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"

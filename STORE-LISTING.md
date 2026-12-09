@@ -1,7 +1,7 @@
 # AutoSub by GrafiGrow — Microsoft Store Listing (v2.0.0)
 
 ## Store title
-AutoSub by GrafiGrow
+AutoSub: Subtitle Downloader by GrafiGrow
 
 ## Short description (one line)
 Clean subtitle downloader with exact OpenSubtitles hash sync — hides .srt clutter next to videos or embeds directly into MKV and MP4.

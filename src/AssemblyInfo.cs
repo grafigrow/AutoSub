@@ -1,7 +1,7 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
 
-[assembly: AssemblyTitle("AutoSub by GrafiGrow")]
+[assembly: AssemblyTitle("AutoSub: Subtitle Downloader by GrafiGrow")]
 [assembly: AssemblyDescription("Clean Subtitle Downloader & Video Embedder — Auto-hide .srt clutter or merge directly into MKV/MP4.")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("GrafiGrow")]

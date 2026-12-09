@@ -65,8 +65,8 @@ namespace AutoSub
             scale = Math.Max(1.0f, NativeMethods.GetWindowDpiScale(Handle));
 
             Text = ProLicense.IsStoreEdition
-                ? "AutoSub by GrafiGrow - Clean Subtitle Downloader"
-                : (settings.HasProAccess ? "AutoSub Pro by GrafiGrow - Clean Subtitle Downloader & Embedder" : "AutoSub by GrafiGrow - Subtitle Downloader (Free + Pro)");
+                ? "AutoSub: Subtitle Downloader by GrafiGrow"
+                : (settings.HasProAccess ? "AutoSub Pro: Subtitle Downloader & Embedder" : "AutoSub: Subtitle Downloader (Free + Pro)");
             Font = new Font("Segoe UI", 9.5f);
             Size = new Size(S(980), S(680));
             MinimumSize = new Size(S(840), S(580));
