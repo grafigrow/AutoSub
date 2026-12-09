@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AppxManifest.xml — AutoSub by GrafiGrow -->
-<!-- PLACEHOLDER: Reserve "AutoSub by GrafiGrow" in Partner Center before packing. -->
+<!-- AppxManifest.xml — AutoSub: Subtitle Downloader by GrafiGrow (Store ID: 9NLLVXPNH8LT, PFN: Grafigrow.AutoSubbyGrafiGrow_qcnjprgy2nz20) -->
 <Package
   xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
   xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
